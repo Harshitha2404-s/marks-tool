@@ -8,8 +8,12 @@ def main():
 	print("Count :",len(MARKS))
 	print("Avrage :",average(MARKS))
 	print("Highest :",highest(MARKS))
+<<<<<<< Updated upstream
 	print("Lowest :",lowest(MARKS))
 	pass_mark = int(settings["PASS_MARK"])
 	print("Passed :", pass_count(MARKS, pass_mark), "of", len(MARKS))
 if __name__ == "__main__":
+=======
+if __name__=="__main__":
+>>>>>>> Stashed changes
 	main()
